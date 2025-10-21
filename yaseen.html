@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Payment Form</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <div class="payment-form">
+    <h1>Payment form</h1>
+
+    <div class="step">
+      <h2><i class="fa-solid fa-user"></i> Step 1: Your details</h2>
+      <input type="text" placeholder="First and last name">
+      <input type="email" placeholder="example@domain.com">
+      <input type="tel" placeholder="Eg. +92345 0000000">
+    </div>
+
+    <div class="step">
+      <h2><i class="fa-solid fa-location-dot"></i> Step 2: Delivery address</h2>
+      <textarea placeholder="Address"></textarea>
+      <input type="text" placeholder="Post code">
+      <input type="text" placeholder="Country">
+    </div>
+
+    <div class="step">
+      <h2><i class="fa-solid fa-credit-card"></i> Step 3: Card details</h2>
+      <div class="card-type">
+        <label><input type="radio" name="card"> <i class="fa-brands fa-cc-visa"></i> VISA</label>
+        <label><input type="radio" name="card"> <i class="fa-solid fa-credit-card"></i> Debit</label>
+        <label><input type="radio" name="card"> <i class="fa-brands fa-cc-mastercard"></i> Mastercard</label>
+      </div>
+
+      <input type="text" placeholder="Card number">
+      <input type="text" placeholder="Security code">
+      <input type="text" placeholder="Exact name as on the card">
+    </div>
+
+    <button>BUY IT!</button>
+  </div>
+</body>
+</html>

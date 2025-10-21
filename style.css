@@ -1,0 +1,123 @@
+
+* {
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.payment-form {
+  background: #ff725e;
+  color: white;
+  padding: 30px 40px;
+  border-radius: 10px;
+  width: 100%;
+  max-width: 480px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 26px;
+  color: #fff;
+
+}
+
+.step {
+  margin-bottom: 25px;
+}
+
+.step h2 {
+  font-size: 18px;
+  font-weight: 600;
+
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #fff7f7;
+}
+
+input, textarea {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  border: 30px solid rgb(220, 237, 241);
+
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #999;
+}
+
+textarea {
+  resize: none;
+  height: 70px;
+ background-color: #e4d4d4;
+ border: 35px solid rgb(216, 238, 216);
+ height: 106px;
+}
+
+input:focus, textarea:focus {
+  outline: 2px solid #ffcab3;
+  background: #fff;
+}
+
+.card-type {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 15px;
+border-radius: 5px;
+  background-color: darkgray;
+  
+}
+
+.card-type label {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  background: rgba(255,255,255,0.2);
+  padding: 6px 10px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.card-type label:hover {
+  background: rgba(255,255,255,0.35);
+}
+
+button {
+  width: 100%;
+  background: #cc2f1a;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background: #b12814;
+}
+
+@media (max-width: 500px) {
+  .payment-form {
+    padding: 25px;
+  }
+}
